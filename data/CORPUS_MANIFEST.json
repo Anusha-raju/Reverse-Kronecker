@@ -1,0 +1,95 @@
+{
+  "corpus_sha256": "874fc5a5d4c061d5920db904cb18fa713157bab799f6055c0b1ed608d33263ba",
+  "n_docs": 8630,
+  "builder": "rk.corpus.build",
+  "python": "3.11.15",
+  "sources": [
+    {
+      "id": "cldr",
+      "via": "babel",
+      "license": "Unicode-3.0",
+      "note": "CLDR display names; natively authored, real conjuncts"
+    },
+    {
+      "id": "django-po",
+      "via": "django",
+      "license": "BSD-3-Clause",
+      "note": "human-translated UI sentences"
+    },
+    {
+      "id": "pycountry",
+      "via": "pycountry",
+      "license": "LGPL-2.1",
+      "note": "translated territory names"
+    },
+    {
+      "id": "cpython-docstrings",
+      "via": "stdlib",
+      "license": "PSF-2.0"
+    },
+    {
+      "id": "cpython-source",
+      "via": "stdlib",
+      "license": "PSF-2.0"
+    },
+    {
+      "id": "generated-arithmetic",
+      "via": "this repo",
+      "license": "MIT"
+    }
+  ],
+  "stats": {
+    "total_chars": 5305151,
+    "chars_by_lane": {
+      "english": 2657703,
+      "code": 1606733,
+      "indic": 710737,
+      "math": 329978
+    },
+    "chars_by_script": {
+      "Latin": 4338180,
+      "Devanagari": 229947,
+      "Arabic": 91940,
+      "Cyrillic": 90823,
+      "Bengali": 83141,
+      "Malayalam": 64657,
+      "Kannada": 55574,
+      "Tamil": 53343,
+      "Telugu": 52708,
+      "Thai": 48992,
+      "Oriya": 38536,
+      "Gurmukhi": 36146,
+      "Gujarati": 33789,
+      "Kana": 32942,
+      "Hangul": 28498,
+      "Han": 25935
+    },
+    "chars_by_lang": {
+      "en": 1940149,
+      "py": 1606733,
+      "num": 329978,
+      "es": 170795,
+      "ar": 100799,
+      "ru": 93907,
+      "fr": 91331,
+      "de": 78732,
+      "ml": 68015,
+      "kn": 57248,
+      "ta": 55980,
+      "mr": 54761,
+      "te": 54336,
+      "th": 53714,
+      "bn": 53070,
+      "ne": 52282,
+      "hi": 50728,
+      "ja": 44876,
+      "zh": 43355,
+      "or": 40968,
+      "ko": 40045,
+      "pa": 38955,
+      "kok": 37543,
+      "gu": 37061
+    },
+    "brahmic_chars": 647841
+  }
+}

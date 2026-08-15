@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+data/cache/
+*.deb
+full_run.log
+logs_*.txt
+go.sh
+# NOTE: submission_artifacts/ is deliberately NOT ignored. The generated
+# artefacts are part of the submission and are committed from a clean run.

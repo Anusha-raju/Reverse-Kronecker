@@ -1,0 +1,2991 @@
+{
+  "invertibility": {
+    "prefix_P16": {
+      "tested": 18297,
+      "exact_roundtrip": 7247,
+      "rate": 0.39608,
+      "failures_are_all_overflow": true
+    },
+    "prefix_suffix_P16": {
+      "tested": 18297,
+      "exact_roundtrip": 7247,
+      "rate": 0.39608,
+      "failures_are_all_overflow": true
+    },
+    "prefix_P32": {
+      "tested": 18297,
+      "exact_roundtrip": 14923,
+      "rate": 0.8156,
+      "failures_are_all_overflow": true
+    },
+    "prefix_suffix_P32": {
+      "tested": 18297,
+      "exact_roundtrip": 14923,
+      "rate": 0.8156,
+      "failures_are_all_overflow": true
+    },
+    "prefix_P48": {
+      "tested": 18297,
+      "exact_roundtrip": 17793,
+      "rate": 0.97245,
+      "failures_are_all_overflow": true
+    },
+    "prefix_suffix_P48": {
+      "tested": 18297,
+      "exact_roundtrip": 17793,
+      "rate": 0.97245,
+      "failures_are_all_overflow": true
+    },
+    "prefix_P64": {
+      "tested": 18297,
+      "exact_roundtrip": 18171,
+      "rate": 0.99311,
+      "failures_are_all_overflow": true
+    },
+    "prefix_suffix_P64": {
+      "tested": 18297,
+      "exact_roundtrip": 18171,
+      "rate": 0.99311,
+      "failures_are_all_overflow": true
+    }
+  },
+  "collisions_v5_scale": {
+    "prefix_P24": {
+      "pos_dim": 24,
+      "window": "prefix",
+      "V": 128073,
+      "n_distinct_codes": 121195,
+      "n_colliding_tokens": 11273,
+      "n_classes": 4395,
+      "collision_rate": 0.08802,
+      "n_truncated_tokens": 40733,
+      "truncation_rate": 0.31805,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 3277,
+          "n_classes": 1200,
+          "max_class": 18,
+          "examples": [
+            [
+              "മണ്ണാങ്കട്ടിയും",
+              "മണ്ണാങ്കട്ടയാ"
+            ],
+            [
+              "വേഗത്തിലെത്തുമ്പോള്‍",
+              "വേഗത്തില്‍"
+            ],
+            [
+              "കഴിയുന്നവനെ",
+              "കഴിയുന്നതിനപ്പുറമാണ്",
+              "കഴിയുന്നതുകൊണ്ട്"
+            ],
+            [
+              "ഗോവിന്ദന്‍പിള്ള",
+              "ഗോവിന്ദന്‍നായര്‍",
+              "ഗോവിന്ദനെളെടം"
+            ]
+          ],
+          "collision_rate": 0.21741
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 2281,
+          "n_classes": 849,
+          "max_class": 37,
+          "examples": [
+            [
+              "ಭರ್ತಿಮಾಡಿದರೆ",
+              "ಭರ್ತಿಮಾಡುವುದನ್ನು"
+            ],
+            [
+              "ಗೋಚರಿಸುತ್ತಿರಬೇಕೆ",
+              "ಗೋಚರಿಸುತ್ತದೆಯೆ"
+            ],
+            [
+              "ಪರಿಣಾಮಕಾರಿಯಾಗಿದೆಯೇ",
+              "ಪರಿಣಾಮಕಾರಿಯಾಗುತ್ತದೆ",
+              "ಪರಿಣಾಮಕಾರಿಯಾಗಿರುವುದಿಲ್ಲ"
+            ],
+            [
+              "ಮಾಡಬೇಕಾಗಿರುವ",
+              "ಮಾಡಬೇಕಾಗ್ತದೆ",
+              "ಮಾಡಬೇಕಾಗಬಹುದು"
+            ]
+          ],
+          "collision_rate": 0.20476
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 2235,
+          "n_classes": 875,
+          "max_class": 14,
+          "examples": [
+            [
+              "ভেঙাচ্ছিল",
+              "ভেঙাচ্ছিস"
+            ],
+            [
+              "বিকচ্ছিলুম",
+              "বিকচ্ছিলে"
+            ],
+            [
+              "বুজচ্ছিলুম",
+              "বুজচ্ছিলেম"
+            ],
+            [
+              "ভজাইয়াছিলি",
+              "ভজাইয়াছি",
+              "ভজাইয়াছিলেন"
+            ]
+          ],
+          "collision_rate": 0.1624
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 952,
+          "n_classes": 399,
+          "max_class": 7,
+          "examples": [
+            [
+              "முற்றுப்பெற",
+              "முற்றுப்பெற்று",
+              "முற்றுப்பெறு"
+            ],
+            [
+              "தித்திப்பான",
+              "தித்திப்பு"
+            ],
+            [
+              "பொறுக்கியெடுக்க",
+              "பொறுக்கியெடு"
+            ],
+            [
+              "உணர்ச்சிவசப்படு",
+              "உணர்ச்சி"
+            ]
+          ],
+          "collision_rate": 0.13208
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 1094,
+          "n_classes": 468,
+          "max_class": 13,
+          "examples": [
+            [
+              "నందనవనము",
+              "నందనవనమునకు"
+            ],
+            [
+              "ఉద్యుక్తపరచిన",
+              "ఉద్యుక్తుడవు",
+              "ఉద్యుక్తత"
+            ],
+            [
+              "చెల్లించినాడు",
+              "చెల్లించివుంటే",
+              "చెల్లించుమంటాడు"
+            ],
+            [
+              "హైడ్రాక్సిలిక్",
+              "హైడ్రాక్సిలేషన్",
+              "హైడ్రాక్సినాన్"
+            ]
+          ],
+          "collision_rate": 0.07258
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 1090,
+          "n_classes": 446,
+          "max_class": 10,
+          "examples": [
+            [
+              "प्रेक्षकांविषयी",
+              "प्रेक्षकांकडे",
+              "प्रेक्षकांबद्दलही"
+            ],
+            [
+              "ख्रिश्चनांना",
+              "ख्रिश्चनांची",
+              "ख्रिश्चन"
+            ],
+            [
+              "ब्रिटिशाना",
+              "ब्रिटिशांचे"
+            ],
+            [
+              "दूरचित्रवाणीवर",
+              "दूरचित्रवाणीच्या"
+            ]
+          ],
+          "collision_rate": 0.0563
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 54,
+          "n_classes": 26,
+          "max_class": 3,
+          "examples": [
+            [
+              "ਅਪਾਰਦਰਸ਼ਕ",
+              "ਅਪਾਰਦਰਸ਼ੀ"
+            ],
+            [
+              "ਇੰਡੋਨੇਸ਼ੀਅਨ",
+              "ਇੰਡੋਨੇਸ਼ੀਆ"
+            ],
+            [
+              "ਕਾਰਜਸਥਾਨ",
+              "ਕਾਰਜਸਥਾਨਾਂ"
+            ],
+            [
+              "ਕੁਨੈਕਸ਼ਨ",
+              "ਕੁਨੈਕਸ਼ਨਾਂ"
+            ]
+          ],
+          "collision_rate": 0.02641
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 26,
+          "n_classes": 11,
+          "max_class": 4,
+          "examples": [
+            [
+              "କ୍ଷୁଦ୍ରତମନ",
+              "କ୍ଷୁଦ୍ରତର"
+            ],
+            [
+              "ତିର୍ଯ୍ଯକ",
+              "ତିର୍ଯ୍ଯକତା"
+            ],
+            [
+              "ନିଷ୍କ୍ରିୟ",
+              "ନିଷ୍କ୍ରିୟଣ"
+            ],
+            [
+              "ନିୟନ୍ତ୍ରକ",
+              "ନିୟନ୍ତ୍ରଣ"
+            ]
+          ],
+          "collision_rate": 0.02527
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 264,
+          "n_classes": 121,
+          "max_class": 5,
+          "examples": [
+            [
+              "અધ્યાત્મશક્તિ",
+              "અધ્યાત્મજ્ઞાન",
+              "અધ્યાત્મજ્ઞાનને"
+            ],
+            [
+              "કોન્ક્રીટનો",
+              "કોન્ક્રીટની"
+            ],
+            [
+              "સંસ્કારવુંમાં",
+              "સંસ્કારવાળી"
+            ],
+            [
+              "અર્થશાસ્ત્ર",
+              "અર્થશાસ્ત્રજ્ઞ"
+            ]
+          ],
+          "collision_rate": 0.0212
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "prefix_P32": {
+      "pos_dim": 32,
+      "window": "prefix",
+      "V": 128073,
+      "n_distinct_codes": 126220,
+      "n_colliding_tokens": 3194,
+      "n_classes": 1341,
+      "collision_rate": 0.02494,
+      "n_truncated_tokens": 23157,
+      "truncation_rate": 0.18081,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 1365,
+          "n_classes": 563,
+          "max_class": 17,
+          "examples": [
+            [
+              "മണ്ണാങ്കട്ടിയും",
+              "മണ്ണാങ്കട്ടയാ"
+            ],
+            [
+              "ഗോവിന്ദന്‍പിള്ള",
+              "ഗോവിന്ദന്‍നായര്‍",
+              "ഗോവിന്ദന്‍കണിയാര്‍"
+            ],
+            [
+              "ഗോവിന്ദമേനോന്‍",
+              "ഗോവിന്ദമേനോന്‍സ്മാരക"
+            ],
+            [
+              "പ്രകടിപ്പിക്കാനാവുന്നില്ല",
+              "പ്രകടിപ്പിക്കപ്പെടുന്നത്"
+            ]
+          ],
+          "collision_rate": 0.09056
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 716,
+          "n_classes": 284,
+          "max_class": 13,
+          "examples": [
+            [
+              "ಗೋಚರಿಸುತ್ತಿರಬೇಕೆ",
+              "ಗೋಚರಿಸುತ್ತದೆಯೆ"
+            ],
+            [
+              "ಪರಿಣಾಮಕಾರಿಯಾಗಿದೆಯೇ",
+              "ಪರಿಣಾಮಕಾರಿಯಾಗುತ್ತದೆ",
+              "ಪರಿಣಾಮಕಾರಿಯಾಗಿರುವುದಿಲ್ಲ"
+            ],
+            [
+              "ಅಸ್ತಿತ್ವದಲ್ಲಿದುವು",
+              "ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ",
+              "ಅಸ್ತಿತ್ವದಲ್ಲಿ"
+            ],
+            [
+              "ನುಡಿಗಟ್ಟುಗಳಿಂದ",
+              "ನುಡಿಗಟ್ಟುಗಳನ್ನು"
+            ]
+          ],
+          "collision_rate": 0.06427
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 291,
+          "n_classes": 128,
+          "max_class": 3,
+          "examples": [
+            [
+              "முற்றுப்பெற",
+              "முற்றுப்பெற்று",
+              "முற்றுப்பெறு"
+            ],
+            [
+              "பொறுக்கியெடுக்க",
+              "பொறுக்கியெடு"
+            ],
+            [
+              "தனிமைப்படுத்த",
+              "தனிமைப்படுத்து"
+            ],
+            [
+              "வெளிக்கொண்டுவந்து",
+              "வெளிக்கொண்டுவா",
+              "வெளிக்கொண்டுவர"
+            ]
+          ],
+          "collision_rate": 0.04037
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 397,
+          "n_classes": 174,
+          "max_class": 5,
+          "examples": [
+            [
+              "সট্‌কাইয়াছিলি",
+              "সট্‌কাইয়াছিলাম",
+              "সট্‌কাইয়াছি"
+            ],
+            [
+              "হাঁপাইতেছিস",
+              "হাঁপাইতেছিলাম"
+            ],
+            [
+              "লাফাইতেছিলে",
+              "লাফাইতেছিলেন"
+            ],
+            [
+              "তোলাচ্ছিলেন",
+              "তোলাচ্ছিলেম"
+            ]
+          ],
+          "collision_rate": 0.02885
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 219,
+          "n_classes": 101,
+          "max_class": 7,
+          "examples": [
+            [
+              "హైడ్రాక్సిలిక్",
+              "హైడ్రాక్సిలేషన్",
+              "హైడ్రాక్సినాన్"
+            ],
+            [
+              "ప్రత్యక్షమైన",
+              "ప్రత్యక్షమే"
+            ],
+            [
+              "అప్పులవాండ్లు",
+              "అప్పులవాండ్లను",
+              "అప్పులవాండ్ల"
+            ],
+            [
+              "క్రౌర్యమును",
+              "క్రౌర్యమున్ను"
+            ]
+          ],
+          "collision_rate": 0.01453
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 165,
+          "n_classes": 72,
+          "max_class": 4,
+          "examples": [
+            [
+              "प्रेक्षकांविषयी",
+              "प्रेक्षकांकडे",
+              "प्रेक्षकांबद्दलही"
+            ],
+            [
+              "ख्रिश्चनांना",
+              "ख्रिश्चनांची"
+            ],
+            [
+              "दूरचित्रवाणीवर",
+              "दूरचित्रवाणीच्या"
+            ],
+            [
+              "पाकिस्तानातला",
+              "पाकिस्तानातून",
+              "पाकिस्तानाला"
+            ]
+          ],
+          "collision_rate": 0.00852
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 39,
+          "n_classes": 18,
+          "max_class": 5,
+          "examples": [
+            [
+              "કોન્ક્રીટનો",
+              "કોન્ક્રીટની"
+            ],
+            [
+              "અર્થશાસ્ત્ર",
+              "અર્થશાસ્ત્રજ્ઞ"
+            ],
+            [
+              "નપુંસકલિંગી",
+              "નપુંસકલિંગે"
+            ],
+            [
+              "વિદ્યાર્થીઓની",
+              "વિદ્યાર્થીઓનાં",
+              "વિદ્યાર્થીવૃત્તિ"
+            ]
+          ],
+          "collision_rate": 0.00313
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 2,
+          "n_classes": 1,
+          "max_class": 2,
+          "examples": [
+            [
+              "ਵਿਸ਼ੇਸਤਾਵਾਂ",
+              "ਵਿਸ਼ੇਸਤਾਵਾਂਰੇਖਾਵਾਂ"
+            ]
+          ],
+          "collision_rate": 0.00098
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "prefix_P40": {
+      "pos_dim": 40,
+      "window": "prefix",
+      "V": 128073,
+      "n_distinct_codes": 127677,
+      "n_colliding_tokens": 706,
+      "n_classes": 310,
+      "collision_rate": 0.00551,
+      "n_truncated_tokens": 9051,
+      "truncation_rate": 0.07067,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 381,
+          "n_classes": 169,
+          "max_class": 6,
+          "examples": [
+            [
+              "ഗോവിന്ദമേനോന്‍",
+              "ഗോവിന്ദമേനോന്‍സ്മാരക"
+            ],
+            [
+              "പ്രകടിപ്പിക്കാനാവുന്നില്ല",
+              "പ്രകടിപ്പിക്കപ്പെടുന്നത്"
+            ],
+            [
+              "പുസ്തകാന്ത്യത്തില്‍ഗ്രന്ഥസൂചി",
+              "പുസ്തകാന്ത്യത്തില്‍വിഷയസൂചികയും"
+            ],
+            [
+              "തെറ്റുതിരുത്തലും",
+              "തെറ്റുതിരുത്തിയതിനു"
+            ]
+          ],
+          "collision_rate": 0.02528
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 193,
+          "n_classes": 80,
+          "max_class": 9,
+          "examples": [
+            [
+              "ಪರಿಣಾಮಕಾರಿಯಾಗಿದೆಯೇ",
+              "ಪರಿಣಾಮಕಾರಿಯಾಗುತ್ತದೆ",
+              "ಪರಿಣಾಮಕಾರಿಯಾಗಿರುವುದಿಲ್ಲ"
+            ],
+            [
+              "ಅಸ್ತಿತ್ವದಲ್ಲಿದುವು",
+              "ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ",
+              "ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ"
+            ],
+            [
+              "ಅಪಾಯಿಂಟ್‌ಮೆಂಟು",
+              "ಅಪಾಯಿಂಟ್‌ಮೆಂಟುಗಳನ್ನು"
+            ],
+            [
+              "ಕ್ಯಾಲೆಂಡರಿನಲ್ಲಿ",
+              "ಕ್ಯಾಲೆಂಡರಿನಲ್ಲಿನ"
+            ]
+          ],
+          "collision_rate": 0.01732
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 61,
+          "n_classes": 28,
+          "max_class": 3,
+          "examples": [
+            [
+              "வெளிக்கொண்டுவந்து",
+              "வெளிக்கொண்டுவா",
+              "வெளிக்கொண்டுவர"
+            ],
+            [
+              "பரிட்சார்த்தமாக",
+              "பரிட்சார்த்தம்"
+            ],
+            [
+              "விளையாட்டுக்காட்டு",
+              "விளையாட்டுக்காட்ட"
+            ],
+            [
+              "வெளுத்துவாங்கு",
+              "வெளுத்துவாங்கி"
+            ]
+          ],
+          "collision_rate": 0.00846
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 26,
+          "n_classes": 11,
+          "max_class": 4,
+          "examples": [
+            [
+              "पुरातत्वसंशोधनात",
+              "पुरातत्वसंशोधक"
+            ],
+            [
+              "मुख्यमंत्र्यांना",
+              "मुख्यमंत्र्यांनाच"
+            ],
+            [
+              "विद्यार्थ्यांचे",
+              "विद्यार्थ्यांसाठी",
+              "विद्यार्थ्यांना"
+            ],
+            [
+              "ब्राह्मणद्वेषी",
+              "ब्राह्मणद्वेषाची"
+            ]
+          ],
+          "collision_rate": 0.00134
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 20,
+          "n_classes": 10,
+          "max_class": 2,
+          "examples": [
+            [
+              "ఖ్రీస్తుమతమును",
+              "ఖ్రీస్తుమతమునుగ"
+            ],
+            [
+              "కసిదీర్చుకోవలెనని",
+              "కసిదీర్చుకోవలసి"
+            ],
+            [
+              "ప్రజాప్రభుత్వమే",
+              "ప్రజాప్రభుత్వం"
+            ],
+            [
+              "వాండ్లిద్దరికి",
+              "వాండ్లిద్దరికీ"
+            ]
+          ],
+          "collision_rate": 0.00133
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 17,
+          "n_classes": 8,
+          "max_class": 3,
+          "examples": [
+            [
+              "চিপ্‌টাইয়াছিলে",
+              "চিপ্‌টাইয়াছিলাম"
+            ],
+            [
+              "পাল্‌টাইতেছিলাম",
+              "পাল্‌টাইতেছিলি"
+            ],
+            [
+              "কোঁচ্‌কাচ্ছিলে",
+              "কোঁচ্‌কাচ্ছিলি"
+            ],
+            [
+              "হাঁট্‌কাইতেছিলি",
+              "হাঁট্‌কাইতেছিলেন"
+            ]
+          ],
+          "collision_rate": 0.00124
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 8,
+          "n_classes": 4,
+          "max_class": 2,
+          "examples": [
+            [
+              "બુદ્ધિપ્રામાણ્યવાદી",
+              "બુદ્ધિપ્રામાણ્યવાદમાં"
+            ],
+            [
+              "ઇન્ડિસ્ક્રિમિનેશન",
+              "ઇન્ડિસ્ક્રિમિનેઇટ્લી"
+            ],
+            [
+              "જ્ઞાનેંદ્રિયોનો",
+              "જ્ઞાનેંદ્રિયોથી"
+            ],
+            [
+              "જ્ઞાનપ્રામાણ્યમીમાંસા",
+              "જ્ઞાનપ્રામાણ્ય"
+            ]
+          ],
+          "collision_rate": 0.00064
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "prefix_P48": {
+      "pos_dim": 48,
+      "window": "prefix",
+      "V": 128073,
+      "n_distinct_codes": 128005,
+      "n_colliding_tokens": 131,
+      "n_classes": 63,
+      "collision_rate": 0.00102,
+      "n_truncated_tokens": 3601,
+      "truncation_rate": 0.02812,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 91,
+          "n_classes": 43,
+          "max_class": 3,
+          "examples": [
+            [
+              "പുസ്തകാന്ത്യത്തില്‍ഗ്രന്ഥസൂചി",
+              "പുസ്തകാന്ത്യത്തില്‍വിഷയസൂചികയും"
+            ],
+            [
+              "പ്രസിദ്ധീകരിക്കപ്പെടുന്നത്",
+              "പ്രസിദ്ധീകരിക്കപ്പെട്ടില്ലെന്നതാണ്"
+            ],
+            [
+              "പരിഹരിക്കുന്നതിനും",
+              "പരിഹരിക്കുന്നതിന്"
+            ],
+            [
+              "പ്രവര്‍ത്തനങ്ങളെപ്പറ്റി",
+              "പ്രവര്‍ത്തനങ്ങളെയും"
+            ]
+          ],
+          "collision_rate": 0.00604
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 26,
+          "n_classes": 13,
+          "max_class": 2,
+          "examples": [
+            [
+              "ನಿಲುಕಿಸಿಕೊಳ್ಳಲಾಗಿಲ್ಲ",
+              "ನಿಲುಕಿಸಿಕೊಳ್ಳಲಾಗಲಿಲ್ಲ"
+            ],
+            [
+              "ನಿರ್ಲಕ್ಷಿಸಲಾಗುತ್ತದೆ",
+              "ನಿರ್ಲಕ್ಷಿಸಲಾಗುತ್ತಿದೆ"
+            ],
+            [
+              "ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿದ್ದಾಗ",
+              "ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿದಲ್ಲಿ"
+            ],
+            [
+              "ಎಲೆಕ್ಟ್ರೊಲೈಟ್‌ಗಳಲ್ಲಿ",
+              "ಎಲೆಕ್ಟ್ರೊಲೈಟ್‌ಗಳಾದ"
+            ]
+          ],
+          "collision_rate": 0.00233
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 10,
+          "n_classes": 5,
+          "max_class": 2,
+          "examples": [
+            [
+              "விளையாட்டுக்காட்டு",
+              "விளையாட்டுக்காட்ட"
+            ],
+            [
+              "தான்தோன்றித்தனமான",
+              "தான்தோன்றித்தனமாக"
+            ],
+            [
+              "தண்ணீர்தெளித்துவிட",
+              "தண்ணீர்தெளித்துவிட்டு"
+            ],
+            [
+              "ததிங்கிணத்தோம்போடு",
+              "ததிங்கிணத்தோம்போட்டு"
+            ]
+          ],
+          "collision_rate": 0.00139
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 2,
+          "n_classes": 1,
+          "max_class": 2,
+          "examples": [
+            [
+              "બુદ્ધિપ્રામાણ્યવાદી",
+              "બુદ્ધિપ્રામાણ્યવાદમાં"
+            ]
+          ],
+          "collision_rate": 0.00016
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 2,
+          "n_classes": 1,
+          "max_class": 2,
+          "examples": [
+            [
+              "मुख्यमंत्र्यांना",
+              "मुख्यमंत्र्यांनाच"
+            ]
+          ],
+          "collision_rate": 0.0001
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "prefix_P64": {
+      "pos_dim": 64,
+      "window": "prefix",
+      "V": 128073,
+      "n_distinct_codes": 128069,
+      "n_colliding_tokens": 8,
+      "n_classes": 4,
+      "collision_rate": 6e-05,
+      "n_truncated_tokens": 834,
+      "truncation_rate": 0.00651,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 8,
+          "n_classes": 4,
+          "max_class": 2,
+          "examples": [
+            [
+              "സര്‍വ്വമതസമ്മേളനത്തില്‍ഗ്രന്ഥകാരന്‍",
+              "സര്‍വ്വമതസമ്മേളനത്തില്‍"
+            ],
+            [
+              "പുരാണകഥാപാത്രങ്ങളെക്കുറിച്ചു",
+              "പുരാണകഥാപാത്രങ്ങളെക്കുറിച്ചുള്ള"
+            ],
+            [
+              "സ്റ്റാന്‍ഡേര്‍ഡിലേക്കും",
+              "സ്റ്റാന്‍ഡേര്‍ഡിലേക്ക്"
+            ],
+            [
+              "മാര്‍ത്താണ്ഡവര്‍മ്മയുടെ",
+              "മാര്‍ത്താണ്ഡവര്‍മ്മയും"
+            ]
+          ],
+          "collision_rate": 0.00053
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "prefix_suffix_P24": {
+      "pos_dim": 24,
+      "window": "prefix_suffix",
+      "V": 128073,
+      "n_distinct_codes": 126683,
+      "n_colliding_tokens": 2585,
+      "n_classes": 1195,
+      "collision_rate": 0.02018,
+      "n_truncated_tokens": 40733,
+      "truncation_rate": 0.31805,
+      "per_script": {
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 685,
+          "n_classes": 295,
+          "max_class": 7,
+          "examples": [
+            [
+              "ಸಮರ್ಥಿಸಿಕೊಳ್ಳುತ್ತಾರೆ",
+              "ಸಮರ್ಥರಾಗಿರುತ್ತಾರೆ"
+            ],
+            [
+              "ಕ್ಯಾಲೆಂಡರಿನಲ್ಲಿ",
+              "ಕ್ಯಾಶೆಯಲ್ಲಿ",
+              "ಕ್ಯಾಮೆರಾದಲ್ಲಿ"
+            ],
+            [
+              "ಸಮ್ಮೆಳನಗಳಲ್ಲಿ",
+              "ಸಮ್ಮೇಳನಗಳಲ್ಲಿ"
+            ],
+            [
+              "ಪ್ರತಿಯಲ್ಲಿ",
+              "ಪ್ರತಿನಿಧಿಸುತ್ತಿದ್ದಲ್ಲಿ",
+              "ಪ್ರತ್ಯುತ್ತರದಲ್ಲಿ"
+            ]
+          ],
+          "collision_rate": 0.06149
+        },
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 876,
+          "n_classes": 404,
+          "max_class": 6,
+          "examples": [
+            [
+              "മറന്നിരിക്കുന്നു",
+              "മറന്നുപോയിരിക്കുന്നു"
+            ],
+            [
+              "ഒളിമ്പസ്സിലെ",
+              "ഒളിമ്പസിലെ"
+            ],
+            [
+              "തത്വത്തേയും",
+              "തത്വങ്ങളേയും"
+            ],
+            [
+              "ശ്രീരാംശര്‍മ്മ",
+              "ശ്രീരാമവര്‍മ്മ"
+            ]
+          ],
+          "collision_rate": 0.05812
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 350,
+          "n_classes": 172,
+          "max_class": 3,
+          "examples": [
+            [
+              "ঢুকিতেছিলেন",
+              "ঢুকিয়াছিলেন"
+            ],
+            [
+              "উপ্‌চচ্ছিস",
+              "উপ্‌ড়চ্ছিস"
+            ],
+            [
+              "গলিয়াছিলেন",
+              "গলিয়েছিলেন"
+            ],
+            [
+              "বাঁধছিলি",
+              "বাঁধাচ্ছিলি"
+            ]
+          ],
+          "collision_rate": 0.02543
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 152,
+          "n_classes": 73,
+          "max_class": 3,
+          "examples": [
+            [
+              "தட்டுப்பட்டு",
+              "தட்டிக்கேட்டு"
+            ],
+            [
+              "பொருண்மையியல்",
+              "பொருளியல்"
+            ],
+            [
+              "விளையாட்டுக்காட்டு",
+              "விளையாட்டு"
+            ],
+            [
+              "உயிர்ப்பு",
+              "உயிர்த்துடிப்பு"
+            ]
+          ],
+          "collision_rate": 0.02109
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 290,
+          "n_classes": 138,
+          "max_class": 4,
+          "examples": [
+            [
+              "పచ్చబొట్టు",
+              "పచ్చడిగాకొట్టు"
+            ],
+            [
+              "వురిదీశినారు",
+              "వురికినారు"
+            ],
+            [
+              "ధమ్మల్లం",
+              "ధమ్మిల్లం"
+            ],
+            [
+              "చెల్లించినాడు",
+              "చెల్లించివేసినాడు"
+            ]
+          ],
+          "collision_rate": 0.01924
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 185,
+          "n_classes": 90,
+          "max_class": 3,
+          "examples": [
+            [
+              "वर्गावर्गातून",
+              "वर्गातून"
+            ],
+            [
+              "प्रासादाच्या",
+              "प्रातिवत्याच्या"
+            ],
+            [
+              "प्रफ़ुल्लित",
+              "प्रफुल्लित"
+            ],
+            [
+              "त्याच्यावरील",
+              "त्यावरील"
+            ]
+          ],
+          "collision_rate": 0.00955
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 11,
+          "n_classes": 5,
+          "max_class": 3,
+          "examples": [
+            [
+              "ਖੱਬੇਮੱਧਸੱਜਾ",
+              "ਖੱਬੇਸੱਜਾ"
+            ],
+            [
+              "ਚਾਲੂਲਾਈਨ",
+              "ਚਾਲੂਲਾਈਨਬੰਦਲਾਈਨ"
+            ],
+            [
+              "ਵਿਸ਼ੇਸਤਾਵਾਂ",
+              "ਵਿਸ਼ੇਸਤਾਵਾਂਰੇਖਾਵਾਂ",
+              "ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ"
+            ],
+            [
+              "ਸਥਾਨਅੰਤਰਣ",
+              "ਸਥਾਨੰਤਰਣ"
+            ]
+          ],
+          "collision_rate": 0.00538
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 36,
+          "n_classes": 18,
+          "max_class": 2,
+          "examples": [
+            [
+              "ગૂંથણવાળું",
+              "ગૂંથણીવાળું"
+            ],
+            [
+              "ઉત્તરબિંદુ",
+              "ઉત્તરાયણબિંદુ"
+            ],
+            [
+              "ધ્રસાવું",
+              "ધ્રસકાવું"
+            ],
+            [
+              "દુર્બુદ્ધિયું",
+              "દુર્ગતિયું"
+            ]
+          ],
+          "collision_rate": 0.00289
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "prefix_suffix_P32": {
+      "pos_dim": 32,
+      "window": "prefix_suffix",
+      "V": 128073,
+      "n_distinct_codes": 127893,
+      "n_colliding_tokens": 349,
+      "n_classes": 169,
+      "collision_rate": 0.00273,
+      "n_truncated_tokens": 23157,
+      "truncation_rate": 0.18081,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 200,
+          "n_classes": 97,
+          "max_class": 5,
+          "examples": [
+            [
+              "മറന്നിരിക്കുന്നു",
+              "മറന്നുപോയിരിക്കുന്നു"
+            ],
+            [
+              "ശ്രീരാംശര്‍മ്മ",
+              "ശ്രീരാമവര്‍മ്മ"
+            ],
+            [
+              "പ്രസിദ്ധമായിരുന്നു",
+              "പ്രസിദ്ധംചെയ്തിരുന്നു"
+            ],
+            [
+              "പ്രസിദ്ധീകരിക്കപ്പെടുന്നത്",
+              "പ്രസിദ്ധീകരിക്കുന്നത്",
+              "പ്രസിദ്ധപ്പെടുത്തുന്നത്"
+            ]
+          ],
+          "collision_rate": 0.01327
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 95,
+          "n_classes": 45,
+          "max_class": 4,
+          "examples": [
+            [
+              "ಸಮರ್ಥಿಸಿಕೊಳ್ಳುತ್ತಾರೆ",
+              "ಸಮರ್ಥರಾಗಿರುತ್ತಾರೆ"
+            ],
+            [
+              "ನಿರ್ಲಕ್ಷಿಸಲಾಗುತ್ತದೆ",
+              "ನಿರ್ಲಕ್ಷಿಸುತ್ತದೆ"
+            ],
+            [
+              "ಲಗತ್ತಗಳನ್ನು",
+              "ಲಗತ್ತುಗಳನ್ನು"
+            ],
+            [
+              "ಪತ್ತೆಹಚ್ಚಲ್ಪಡುತ್ತದೆ",
+              "ಪತ್ತೆಗಾರನಾಗಿರುತ್ತದೆ"
+            ]
+          ],
+          "collision_rate": 0.00853
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 26,
+          "n_classes": 13,
+          "max_class": 2,
+          "examples": [
+            [
+              "అప్పటిప్పటికి",
+              "అప్పటప్పటికి"
+            ],
+            [
+              "నూటముఫ్ఫైఏడు",
+              "నూటముప్ఫైఏడు"
+            ],
+            [
+              "ఇంగ్లీషువాండ్లు",
+              "ఇంగ్లిషువాండ్లు"
+            ],
+            [
+              "కలుపుతున్నారు",
+              "కలుపుకొన్నారు"
+            ]
+          ],
+          "collision_rate": 0.00172
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 12,
+          "n_classes": 6,
+          "max_class": 2,
+          "examples": [
+            [
+              "থুব্‌ড়েছিলেন",
+              "থুব্‌ড়াইতেছিলেন"
+            ],
+            [
+              "চিম্‌সাইতেছিস",
+              "চিম্‌টাইতেছিস"
+            ],
+            [
+              "উপ্‌চিয়েছিলেন",
+              "উপ্‌চাইতেছিলেন"
+            ],
+            [
+              "খাব্‌লাইতেছিলেন",
+              "খাব্‌লেছিলেন"
+            ]
+          ],
+          "collision_rate": 0.00087
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 12,
+          "n_classes": 6,
+          "max_class": 2,
+          "examples": [
+            [
+              "निरोपांद्वारे",
+              "निरोपाद्वारे"
+            ],
+            [
+              "वर्षांपर्यंत",
+              "वर्षापर्यंत"
+            ],
+            [
+              "विश्विद्यालय",
+              "विश्वविद्यालय"
+            ],
+            [
+              "स्विटज़रलैंड",
+              "स्विट्ज़रलैंड"
+            ]
+          ],
+          "collision_rate": 0.00062
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 4,
+          "n_classes": 2,
+          "max_class": 2,
+          "examples": [
+            [
+              "வழிக்குவந்து",
+              "வழிக்குக்கொண்டுவந்து"
+            ],
+            [
+              "பக்கவாட்டுத்",
+              "பக்கவெட்டுத்"
+            ]
+          ],
+          "collision_rate": 0.00055
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "prefix_suffix_P40": {
+      "pos_dim": 40,
+      "window": "prefix_suffix",
+      "V": 128073,
+      "n_distinct_codes": 128034,
+      "n_colliding_tokens": 78,
+      "n_classes": 39,
+      "collision_rate": 0.00061,
+      "n_truncated_tokens": 9051,
+      "truncation_rate": 0.07067,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 44,
+          "n_classes": 22,
+          "max_class": 2,
+          "examples": [
+            [
+              "പ്രസിദ്ധമായിരുന്നു",
+              "പ്രസിദ്ധംചെയ്തിരുന്നു"
+            ],
+            [
+              "ശ്രേയാംസ്‌കുമാര്‍",
+              "ശ്രേയാംസ്കുമാര്‍"
+            ],
+            [
+              "ബാലകൃഷ്ണപ്പണിക്കര്‍",
+              "ബാലകൃഷ്ണപണിക്കര്‍"
+            ],
+            [
+              "ദേശീയപ്രസ്ഥാനത്തെക്കുറിച്ചുള്ള",
+              "ദേശീയപ്രശ്നങ്ങളെക്കുറിച്ചുള്ള"
+            ]
+          ],
+          "collision_rate": 0.00292
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 24,
+          "n_classes": 12,
+          "max_class": 2,
+          "examples": [
+            [
+              "ಗೊತ್ತಿರದಿದ್ದರೆ",
+              "ಗೊತ್ತಿಲ್ಲದಿದ್ದರೆ"
+            ],
+            [
+              "ಪರಿಚಾರಕದೊಂದಿಗೆ",
+              "ಪರಿಚಾರಕಕದೊಂದಿಗೆ"
+            ],
+            [
+              "ಅನುಸ್ಥಾಪನರಹಿತಗೊಳಿಸುವುದು",
+              "ಅನುಸ್ಥಾಪಿಸುವುದು"
+            ],
+            [
+              "ಸಂಪರ್ಕಸಾಧಿಸಲಾಗಿಲ್ಲ",
+              "ಸಂಪರ್ಕಹೊಂದಲಾಗಿಲ್ಲ"
+            ]
+          ],
+          "collision_rate": 0.00215
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 8,
+          "n_classes": 4,
+          "max_class": 2,
+          "examples": [
+            [
+              "సంభవించబొయ్యేది",
+              "సంభవించపొయ్యేది"
+            ],
+            [
+              "సార్వభొఉమాధికారం",
+              "సార్వభౌమత్వాధికారం"
+            ],
+            [
+              "పర్యవసిస్తున్నది",
+              "పర్యవసానమవుతున్నది"
+            ],
+            [
+              "యెత్తుకున్నారు",
+              "యెత్తుతున్నారు"
+            ]
+          ],
+          "collision_rate": 0.00053
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 2,
+          "n_classes": 1,
+          "max_class": 2,
+          "examples": [
+            [
+              "कार्बनडाइऑक्साइड",
+              "कार्बनडॉइऑक्साइड"
+            ]
+          ],
+          "collision_rate": 0.0001
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "prefix_suffix_P48": {
+      "pos_dim": 48,
+      "window": "prefix_suffix",
+      "V": 128073,
+      "n_distinct_codes": 128064,
+      "n_colliding_tokens": 18,
+      "n_classes": 9,
+      "collision_rate": 0.00014,
+      "n_truncated_tokens": 3601,
+      "truncation_rate": 0.02812,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 16,
+          "n_classes": 8,
+          "max_class": 2,
+          "examples": [
+            [
+              "ബാലകൃഷ്ണപ്പണിക്കര്‍",
+              "ബാലകൃഷ്ണപണിക്കര്‍"
+            ],
+            [
+              "ദേശീയപ്രസ്ഥാനത്തെക്കുറിച്ചുള്ള",
+              "ദേശീയപ്രശ്നങ്ങളെക്കുറിച്ചുള്ള"
+            ],
+            [
+              "കമ്മ്യൂണിസത്തെക്കുറിച്ചുള്ള",
+              "കമ്മ്യൂണിസ്റ്റ്നേതാക്കന്‍മാരെക്കുറിച്ചുള്ള"
+            ],
+            [
+              "ജീവചരിത്രത്തെക്കുറിപ്പും",
+              "ജീവചരിത്രക്കുറിപ്പും"
+            ]
+          ],
+          "collision_rate": 0.00106
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 2,
+          "n_classes": 1,
+          "max_class": 2,
+          "examples": [
+            [
+              "ಅನುಸ್ಥಾಪಿತವಾಗಿರುವುದಿಲ್ಲ",
+              "ಅನುಸ್ಥಾಪಿತವಾಗುವುದಿಲ್ಲ"
+            ]
+          ],
+          "collision_rate": 0.00018
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "prefix_suffix_P64": {
+      "pos_dim": 64,
+      "window": "prefix_suffix",
+      "V": 128073,
+      "n_distinct_codes": 128073,
+      "n_colliding_tokens": 0,
+      "n_classes": 0,
+      "collision_rate": 0.0,
+      "n_truncated_tokens": 834,
+      "truncation_rate": 0.00651,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "wrap_P24": {
+      "pos_dim": 24,
+      "window": "wrap",
+      "V": 128073,
+      "n_distinct_codes": 128072,
+      "n_colliding_tokens": 2,
+      "n_classes": 1,
+      "collision_rate": 2e-05,
+      "n_truncated_tokens": 40733,
+      "truncation_rate": 0.31805,
+      "per_script": {
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 2,
+          "n_classes": 1,
+          "max_class": 2,
+          "examples": [
+            [
+              "புண்ணாக்கி",
+              "பிண்ணாக்கு"
+            ]
+          ],
+          "collision_rate": 0.00028
+        },
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "wrap_P32": {
+      "pos_dim": 32,
+      "window": "wrap",
+      "V": 128073,
+      "n_distinct_codes": 128073,
+      "n_colliding_tokens": 0,
+      "n_classes": 0,
+      "collision_rate": 0.0,
+      "n_truncated_tokens": 23157,
+      "truncation_rate": 0.18081,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "wrap_P40": {
+      "pos_dim": 40,
+      "window": "wrap",
+      "V": 128073,
+      "n_distinct_codes": 128073,
+      "n_colliding_tokens": 0,
+      "n_classes": 0,
+      "collision_rate": 0.0,
+      "n_truncated_tokens": 9051,
+      "truncation_rate": 0.07067,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "wrap_P48": {
+      "pos_dim": 48,
+      "window": "wrap",
+      "V": 128073,
+      "n_distinct_codes": 128073,
+      "n_colliding_tokens": 0,
+      "n_classes": 0,
+      "collision_rate": 0.0,
+      "n_truncated_tokens": 3601,
+      "truncation_rate": 0.02812,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    },
+    "wrap_P64": {
+      "pos_dim": 64,
+      "window": "wrap",
+      "V": 128073,
+      "n_distinct_codes": 128073,
+      "n_colliding_tokens": 0,
+      "n_classes": 0,
+      "collision_rate": 0.0,
+      "n_truncated_tokens": 834,
+      "truncation_rate": 0.00651,
+      "per_script": {
+        "Malayalam": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Telugu": {
+          "n_tokens": 15073,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Bengali": {
+          "n_tokens": 13762,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gujarati": {
+          "n_tokens": 12451,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Kannada": {
+          "n_tokens": 11140,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Empty": {
+          "n_tokens": 1,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Devanagari": {
+          "n_tokens": 19362,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Tamil": {
+          "n_tokens": 7208,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Gurmukhi": {
+          "n_tokens": 2045,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Oriya": {
+          "n_tokens": 1029,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Latin": {
+          "n_tokens": 30900,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Cyrillic": {
+          "n_tokens": 5,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        },
+        "Other": {
+          "n_tokens": 24,
+          "n_colliding": 0,
+          "n_classes": 0,
+          "max_class": 0,
+          "examples": [],
+          "collision_rate": 0.0
+        }
+      }
+    }
+  },
+  "rank": {
+    "P16_d128": {
+      "V": 40000,
+      "code_dim": 4096,
+      "occupied_cells": 309,
+      "rank_A": 296,
+      "d_model": 128,
+      "reverse_head_logit_rank": 128,
+      "dense_head_logit_rank": 128,
+      "rank_parity": true
+    },
+    "P16_d1024": {
+      "V": 40000,
+      "code_dim": 4096,
+      "occupied_cells": 309,
+      "rank_A": 296,
+      "d_model": 1024,
+      "reverse_head_logit_rank": 296,
+      "dense_head_logit_rank": 1024,
+      "rank_parity": false
+    },
+    "P16_d8096": {
+      "V": 40000,
+      "code_dim": 4096,
+      "occupied_cells": 309,
+      "rank_A": 296,
+      "d_model": 8096,
+      "reverse_head_logit_rank": 296,
+      "dense_head_logit_rank": 8096,
+      "rank_parity": false
+    },
+    "P32_d128": {
+      "V": 40000,
+      "code_dim": 8192,
+      "occupied_cells": 633,
+      "rank_A": 603,
+      "d_model": 128,
+      "reverse_head_logit_rank": 128,
+      "dense_head_logit_rank": 128,
+      "rank_parity": true
+    },
+    "P32_d1024": {
+      "V": 40000,
+      "code_dim": 8192,
+      "occupied_cells": 633,
+      "rank_A": 603,
+      "d_model": 1024,
+      "reverse_head_logit_rank": 603,
+      "dense_head_logit_rank": 1024,
+      "rank_parity": false
+    },
+    "P32_d8096": {
+      "V": 40000,
+      "code_dim": 8192,
+      "occupied_cells": 633,
+      "rank_A": 603,
+      "d_model": 8096,
+      "reverse_head_logit_rank": 603,
+      "dense_head_logit_rank": 8096,
+      "rank_parity": false
+    }
+  },
+  "parameter_arithmetic": {
+    "v5_reference_131072x8096": {
+      "dense_untied": {
+        "scheme": "dense_untied",
+        "input_params": 1061158912,
+        "output_params": 1061158912,
+        "bias_params": 0,
+        "total_params": 2122317824,
+        "train_state_gb": 31.625,
+        "reduction_vs_dense_untied": 0.0,
+        "x_smaller": 1.0
+      },
+      "dense_tied": {
+        "scheme": "dense_tied",
+        "input_params": 1061158912,
+        "output_params": 0,
+        "bias_params": 0,
+        "total_params": 1061158912,
+        "train_state_gb": 15.812,
+        "reduction_vs_dense_untied": 0.5,
+        "x_smaller": 2.0
+      },
+      "kron_in_dense_out": {
+        "scheme": "kron_in_dense_out",
+        "input_params": 66322432,
+        "output_params": 1061158912,
+        "bias_params": 0,
+        "total_params": 1127481344,
+        "train_state_gb": 16.801,
+        "reduction_vs_dense_untied": 0.46875,
+        "x_smaller": 1.88
+      },
+      "reverse_kron_untied": {
+        "scheme": "reverse_kron_untied",
+        "input_params": 66322432,
+        "output_params": 66322432,
+        "bias_params": 131072,
+        "total_params": 132775936,
+        "train_state_gb": 1.979,
+        "reduction_vs_dense_untied": 0.937438,
+        "x_smaller": 15.98
+      },
+      "reverse_kron_tied": {
+        "scheme": "reverse_kron_tied",
+        "input_params": 66322432,
+        "output_params": 0,
+        "bias_params": 131072,
+        "total_params": 66453504,
+        "train_state_gb": 0.99,
+        "reduction_vs_dense_untied": 0.968688,
+        "x_smaller": 31.94
+      },
+      "_config": {
+        "V": 131072,
+        "d_model": 8096,
+        "pos_dim": 32,
+        "char_dim": 256,
+        "code_dim": 8192
+      }
+    },
+    "v5_reference_pos64": {
+      "dense_untied": {
+        "scheme": "dense_untied",
+        "input_params": 1061158912,
+        "output_params": 1061158912,
+        "bias_params": 0,
+        "total_params": 2122317824,
+        "train_state_gb": 31.625,
+        "reduction_vs_dense_untied": 0.0,
+        "x_smaller": 1.0
+      },
+      "dense_tied": {
+        "scheme": "dense_tied",
+        "input_params": 1061158912,
+        "output_params": 0,
+        "bias_params": 0,
+        "total_params": 1061158912,
+        "train_state_gb": 15.812,
+        "reduction_vs_dense_untied": 0.5,
+        "x_smaller": 2.0
+      },
+      "kron_in_dense_out": {
+        "scheme": "kron_in_dense_out",
+        "input_params": 132644864,
+        "output_params": 1061158912,
+        "bias_params": 0,
+        "total_params": 1193803776,
+        "train_state_gb": 17.789,
+        "reduction_vs_dense_untied": 0.4375,
+        "x_smaller": 1.78
+      },
+      "reverse_kron_untied": {
+        "scheme": "reverse_kron_untied",
+        "input_params": 132644864,
+        "output_params": 132644864,
+        "bias_params": 131072,
+        "total_params": 265420800,
+        "train_state_gb": 3.955,
+        "reduction_vs_dense_untied": 0.874938,
+        "x_smaller": 8.0
+      },
+      "reverse_kron_tied": {
+        "scheme": "reverse_kron_tied",
+        "input_params": 132644864,
+        "output_params": 0,
+        "bias_params": 131072,
+        "total_params": 132775936,
+        "train_state_gb": 1.979,
+        "reduction_vs_dense_untied": 0.937438,
+        "x_smaller": 15.98
+      },
+      "_config": {
+        "V": 131072,
+        "d_model": 8096,
+        "pos_dim": 64,
+        "char_dim": 256,
+        "code_dim": 16384
+      }
+    },
+    "vocab_1M_x8096": {
+      "dense_untied": {
+        "scheme": "dense_untied",
+        "input_params": 8096000000,
+        "output_params": 8096000000,
+        "bias_params": 0,
+        "total_params": 16192000000,
+        "train_state_gb": 241.28,
+        "reduction_vs_dense_untied": 0.0,
+        "x_smaller": 1.0
+      },
+      "dense_tied": {
+        "scheme": "dense_tied",
+        "input_params": 8096000000,
+        "output_params": 0,
+        "bias_params": 0,
+        "total_params": 8096000000,
+        "train_state_gb": 120.64,
+        "reduction_vs_dense_untied": 0.5,
+        "x_smaller": 2.0
+      },
+      "kron_in_dense_out": {
+        "scheme": "kron_in_dense_out",
+        "input_params": 66322432,
+        "output_params": 8096000000,
+        "bias_params": 0,
+        "total_params": 8162322432,
+        "train_state_gb": 121.628,
+        "reduction_vs_dense_untied": 0.495904,
+        "x_smaller": 1.98
+      },
+      "reverse_kron_untied": {
+        "scheme": "reverse_kron_untied",
+        "input_params": 66322432,
+        "output_params": 66322432,
+        "bias_params": 1000000,
+        "total_params": 133644864,
+        "train_state_gb": 1.991,
+        "reduction_vs_dense_untied": 0.991746,
+        "x_smaller": 121.16
+      },
+      "reverse_kron_tied": {
+        "scheme": "reverse_kron_tied",
+        "input_params": 66322432,
+        "output_params": 0,
+        "bias_params": 1000000,
+        "total_params": 67322432,
+        "train_state_gb": 1.003,
+        "reduction_vs_dense_untied": 0.995842,
+        "x_smaller": 240.51
+      },
+      "_config": {
+        "V": 1000000,
+        "d_model": 8096,
+        "pos_dim": 32,
+        "char_dim": 256,
+        "code_dim": 8192
+      }
+    },
+    "toy_8192x96": {
+      "dense_untied": {
+        "scheme": "dense_untied",
+        "input_params": 786432,
+        "output_params": 786432,
+        "bias_params": 0,
+        "total_params": 1572864,
+        "train_state_gb": 0.023,
+        "reduction_vs_dense_untied": 0.0,
+        "x_smaller": 1.0
+      },
+      "dense_tied": {
+        "scheme": "dense_tied",
+        "input_params": 786432,
+        "output_params": 0,
+        "bias_params": 0,
+        "total_params": 786432,
+        "train_state_gb": 0.012,
+        "reduction_vs_dense_untied": 0.5,
+        "x_smaller": 2.0
+      },
+      "kron_in_dense_out": {
+        "scheme": "kron_in_dense_out",
+        "input_params": 786432,
+        "output_params": 786432,
+        "bias_params": 0,
+        "total_params": 1572864,
+        "train_state_gb": 0.023,
+        "reduction_vs_dense_untied": 0.0,
+        "x_smaller": 1.0
+      },
+      "reverse_kron_untied": {
+        "scheme": "reverse_kron_untied",
+        "input_params": 786432,
+        "output_params": 786432,
+        "bias_params": 8192,
+        "total_params": 1581056,
+        "train_state_gb": 0.024,
+        "reduction_vs_dense_untied": -0.005208,
+        "x_smaller": 0.99
+      },
+      "reverse_kron_tied": {
+        "scheme": "reverse_kron_tied",
+        "input_params": 786432,
+        "output_params": 0,
+        "bias_params": 8192,
+        "total_params": 794624,
+        "train_state_gb": 0.012,
+        "reduction_vs_dense_untied": 0.494792,
+        "x_smaller": 1.98
+      },
+      "_config": {
+        "V": 8192,
+        "d_model": 96,
+        "pos_dim": 32,
+        "char_dim": 256,
+        "code_dim": 8192
+      }
+    }
+  },
+  "head_flops": {
+    "v5_reference": {
+      "dense_head_macs_per_pos": 1061158912,
+      "reverse_kron_macs_per_pos": 68879471,
+      "speedup": 15.41,
+      "dense_head_weight_bytes_bf16": 2122317824,
+      "reverse_head_weight_bytes_bf16": 132644864,
+      "static_index_bytes": 5114078
+    },
+    "vocab_1M": {
+      "dense_head_macs_per_pos": 8096000000,
+      "reverse_kron_macs_per_pos": 85831095,
+      "speedup": 94.32,
+      "dense_head_weight_bytes_bf16": 16192000000,
+      "reverse_head_weight_bytes_bf16": 132644864,
+      "static_index_bytes": 39017326
+    }
+  },
+  "training_vocab_collisions": {
+    "P4": {
+      "collision_rate": 0.24768,
+      "n_classes": 664,
+      "truncation_rate": 0.28381,
+      "n_colliding_tokens": 2029
+    },
+    "P6": {
+      "collision_rate": 0.07874,
+      "n_classes": 240,
+      "truncation_rate": 0.12183,
+      "n_colliding_tokens": 645
+    },
+    "P8": {
+      "collision_rate": 0.01855,
+      "n_classes": 62,
+      "truncation_rate": 0.04077,
+      "n_colliding_tokens": 152
+    },
+    "P12": {
+      "collision_rate": 0.00342,
+      "n_classes": 7,
+      "truncation_rate": 0.00635,
+      "n_colliding_tokens": 28
+    },
+    "P16": {
+      "collision_rate": 0.00171,
+      "n_classes": 3,
+      "truncation_rate": 0.00269,
+      "n_colliding_tokens": 14
+    },
+    "P24": {
+      "collision_rate": 0.00049,
+      "n_classes": 1,
+      "truncation_rate": 0.00061,
+      "n_colliding_tokens": 4
+    },
+    "P32": {
+      "collision_rate": 0.0,
+      "n_classes": 0,
+      "truncation_rate": 0.00012,
+      "n_colliding_tokens": 0
+    }
+  },
+  "v5_vocab_size": 128073,
+  "avg_marks_per_token": 19.51
+}

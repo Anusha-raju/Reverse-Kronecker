@@ -1,0 +1,6 @@
+2026-08-15T00:48:27Z phase=start steps=1000 quick=False only=['e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'e7', 'e8', 'e9', 'e10']
+2026-08-15T00:48:27Z phase=e1 event=static_analysis_start
+2026-08-15T00:51:51Z [PASS] e1 v5_collision_rate=0.02494 classes=1341 truncation=0.1808
+2026-08-15T00:51:51Z phase=data event=tokenising
+2026-08-15T00:51:51Z [PASS] data train_tokens=3164489 val_tokens=198321 V=8192 tokenizer_hash=f0f9f07a301fc22b
+2026-08-15T00:51:51Z phase=e2 event=parity_start

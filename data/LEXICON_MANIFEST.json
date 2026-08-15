@@ -1,0 +1,138 @@
+{
+  "sources": {
+    "hunspell": {
+      "pkgs": [
+        "hunspell-hi",
+        "hunspell-bn",
+        "hunspell-gu",
+        "hunspell-ml",
+        "hunspell-te",
+        "hunspell-en-us"
+      ],
+      "licence": "GPL-2.0 / LGPL-2.1 / MPL-1.1 (per package)"
+    },
+    "aspell": {
+      "pkgs": [
+        "aspell-ta",
+        "aspell-kn",
+        "aspell-mr",
+        "aspell-or",
+        "aspell-pa"
+      ],
+      "licence": "GPL-2.0"
+    }
+  },
+  "note": "word lists are used to derive a vocabulary and its statistics; only derived artefacts are committed",
+  "stats": {
+    "bn": {
+      "script": "Bengali",
+      "n_words": 110750,
+      "mean_bytes": 22.44,
+      "p50_bytes": 21,
+      "p90_bytes": 33,
+      "max_bytes": 69,
+      "frac_over_32B": 0.1239,
+      "frac_over_64B": 0.0
+    },
+    "en": {
+      "script": "Latin",
+      "n_words": 79003,
+      "mean_bytes": 8.1,
+      "p50_bytes": 8,
+      "p90_bytes": 12,
+      "max_bytes": 45,
+      "frac_over_32B": 0.0,
+      "frac_over_64B": 0.0
+    },
+    "gu": {
+      "script": "Gujarati",
+      "n_words": 168956,
+      "mean_bytes": 21.45,
+      "p50_bytes": 21,
+      "p90_bytes": 30,
+      "max_bytes": 135,
+      "frac_over_32B": 0.0813,
+      "frac_over_64B": 0.0001
+    },
+    "hi": {
+      "script": "Devanagari",
+      "n_words": 15990,
+      "mean_bytes": 18.01,
+      "p50_bytes": 18,
+      "p90_bytes": 27,
+      "max_bytes": 57,
+      "frac_over_32B": 0.0366,
+      "frac_over_64B": 0.0
+    },
+    "kn": {
+      "script": "Kannada",
+      "n_words": 59493,
+      "mean_bytes": 28.79,
+      "p50_bytes": 27,
+      "p90_bytes": 45,
+      "max_bytes": 102,
+      "frac_over_32B": 0.3708,
+      "frac_over_64B": 0.0043
+    },
+    "ml": {
+      "script": "Malayalam",
+      "n_words": 142591,
+      "mean_bytes": 36.84,
+      "p50_bytes": 36,
+      "p90_bytes": 57,
+      "max_bytes": 156,
+      "frac_over_32B": 0.5951,
+      "frac_over_64B": 0.0505
+    },
+    "mr": {
+      "script": "Devanagari",
+      "n_words": 70671,
+      "mean_bytes": 22.75,
+      "p50_bytes": 21,
+      "p90_bytes": 33,
+      "max_bytes": 96,
+      "frac_over_32B": 0.1524,
+      "frac_over_64B": 0.0004
+    },
+    "or": {
+      "script": "Oriya",
+      "n_words": 1029,
+      "mean_bytes": 19.85,
+      "p50_bytes": 18,
+      "p90_bytes": 30,
+      "max_bytes": 45,
+      "frac_over_32B": 0.069,
+      "frac_over_64B": 0.0
+    },
+    "pa": {
+      "script": "Gurmukhi",
+      "n_words": 2045,
+      "mean_bytes": 17.47,
+      "p50_bytes": 15,
+      "p90_bytes": 27,
+      "max_bytes": 54,
+      "frac_over_32B": 0.0274,
+      "frac_over_64B": 0.0
+    },
+    "ta": {
+      "script": "Tamil",
+      "n_words": 13917,
+      "mean_bytes": 23.99,
+      "p50_bytes": 24,
+      "p90_bytes": 36,
+      "max_bytes": 72,
+      "frac_over_32B": 0.1869,
+      "frac_over_64B": 0.0007
+    },
+    "te": {
+      "script": "Telugu",
+      "n_words": 125083,
+      "mean_bytes": 26.2,
+      "p50_bytes": 24,
+      "p90_bytes": 39,
+      "max_bytes": 108,
+      "frac_over_32B": 0.2596,
+      "frac_over_64B": 0.001
+    }
+  }
+}

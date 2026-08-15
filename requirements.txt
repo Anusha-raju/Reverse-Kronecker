@@ -1,0 +1,11 @@
+# Runtime. CPU only; no GPU, no network at run time.
+torch>=2.2
+numpy>=1.26
+
+# Build-time only, for `scripts/build_*.py` (the corpus, tokenizer and
+# vocabularies are committed, so a grader never needs these).
+# babel>=2.14        # Unicode CLDR display names
+# django>=5.0        # translation catalogues
+# System packages used once by scripts/build_v5_vocab.py:
+#   hunspell-hi hunspell-bn hunspell-gu hunspell-ml hunspell-te
+#   aspell aspell-ta aspell-kn aspell-mr aspell-or aspell-pa

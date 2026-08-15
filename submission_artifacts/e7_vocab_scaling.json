@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "V": 4096,
+      "dense": {
+        "token_facing_params": 790528,
+        "train_state_gb": 0.0118,
+        "head_fwd_bwd_ms": 60.0
+      },
+      "reverse_kron": {
+        "token_facing_params": 790528,
+        "train_state_gb": 0.0118,
+        "head_fwd_bwd_ms": 329.5
+      },
+      "param_ratio_dense_over_rk": 1.0
+    },
+    {
+      "V": 8192,
+      "dense": {
+        "token_facing_params": 1581056,
+        "train_state_gb": 0.0236,
+        "head_fwd_bwd_ms": 64.8
+      },
+      "reverse_kron": {
+        "token_facing_params": 794624,
+        "train_state_gb": 0.0118,
+        "head_fwd_bwd_ms": 374.6
+      },
+      "param_ratio_dense_over_rk": 1.99
+    },
+    {
+      "V": 16384,
+      "dense": {
+        "token_facing_params": 3162112,
+        "train_state_gb": 0.0471,
+        "head_fwd_bwd_ms": 114.6
+      },
+      "reverse_kron": {
+        "token_facing_params": 802816,
+        "train_state_gb": 0.012,
+        "head_fwd_bwd_ms": 425.4
+      },
+      "param_ratio_dense_over_rk": 3.939
+    },
+    {
+      "V": 32768,
+      "dense": {
+        "token_facing_params": 6324224,
+        "train_state_gb": 0.0942,
+        "head_fwd_bwd_ms": 218.4
+      },
+      "reverse_kron": {
+        "token_facing_params": 819200,
+        "train_state_gb": 0.0122,
+        "head_fwd_bwd_ms": 573.1
+      },
+      "param_ratio_dense_over_rk": 7.72
+    },
+    {
+      "V": 65536,
+      "dense": {
+        "token_facing_params": 12648448,
+        "train_state_gb": 0.1885,
+        "head_fwd_bwd_ms": 414.3
+      },
+      "reverse_kron": {
+        "token_facing_params": 851968,
+        "train_state_gb": 0.0127,
+        "head_fwd_bwd_ms": 1112.0
+      },
+      "param_ratio_dense_over_rk": 14.846
+    },
+    {
+      "V": 131072,
+      "dense": {
+        "token_facing_params": 25296896,
+        "train_state_gb": 0.377,
+        "head_fwd_bwd_ms": 664.4
+      },
+      "reverse_kron": {
+        "token_facing_params": 917504,
+        "train_state_gb": 0.0137,
+        "head_fwd_bwd_ms": 2043.8
+      },
+      "param_ratio_dense_over_rk": 27.571
+    }
+  ],
+  "d_model": 96,
+  "pos_dim": 32
+}
